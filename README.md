@@ -1,3 +1,4 @@
+![CI Status](https://github.com/SXARYS/git-practice-09.02.07/actions/workflows/ci.yml/badge.svg)
 # git-practice-09.02.07
 
 Учебный проект по рабочему листу **Git и GitHub**.
