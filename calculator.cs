@@ -15,5 +15,15 @@ namespace Calculator
         {
             return a * b;
         }
+
+        // Новый метод деления
+        public double Divide(double a, double b)
+        {
+            if (b == 0)
+            {
+                throw new DivideByZeroException("Деление на ноль невозможно.");
+            }
+            return a / b;
+        }
     }
 }
